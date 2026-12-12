@@ -1,6 +1,8 @@
 # Responde Conmigo 🎮
 
-Juego educativo de habilidades sociales.
+Juego educativo de habilidades sociales, pensado para personas autistas con trastorno de la comunicación social.
+
+🔗 **Juégalo en línea:** https://candresvfigueroa-dev.github.io/
 
 ## Estructura de carpetas
 
@@ -33,11 +35,21 @@ responde-conmigo/
 
 ## Música
 
-La música se genera automáticamente con Web Audio API.
-No necesitas ningún archivo .mp3 externo.
-Presiona el botón 🎵 en la esquina superior derecha para activarla.
+La música se genera automáticamente con Web Audio API. No necesitas ningún archivo .mp3 externo. Presiona el botón 🎵 en la esquina superior derecha para activarla.
 
 ## Imágenes
 
-Agrega tus imágenes en la carpeta img/ con los nombres exactos indicados arriba.
-Formatos recomendados: .png o .jpg — tamaño sugerido: 600x300 px.
+Agrega tus imágenes en la carpeta img/ con los nombres exactos indicados arriba. Formatos recomendados: .png o .jpg — tamaño sugerido: 600x300 px.
+
+## Tecnologías
+
+- HTML
+- CSS
+- JavaScript (Web Audio API para la música)
+- GitHub Pages (publicación en línea)
+
+## Autor
+
+**Carlos Andrés Vargas Figueroa**
+Estudiante de Ingeniería de Sistemas, UniEspinal · El Espinal, Tolima, Colombia
+GitHub: [candresvfigueroa-dev](https://github.com/candresvfigueroa-dev)
